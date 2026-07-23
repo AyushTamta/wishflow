@@ -1,0 +1,1 @@
+export default function Page(){return <main><h1>WishFlow v2 - Sprint 1</h1></main>}
